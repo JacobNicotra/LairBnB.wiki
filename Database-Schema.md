@@ -4,7 +4,7 @@
 | id | integer|  not null, primary key  |
 | username  | string |   not null, unique |
 | email|string | not null, unique |
-|hashed_password| string.bindary | not null |
+|hashed_password| string.binary | not null |
 
 
 ## Spots
