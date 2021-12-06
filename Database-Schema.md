@@ -33,3 +33,7 @@
 | content | text | |
 | userId | integer | not null, foreign key |
 | spotId | integer | not null, foreign key |
+
+###
+
+![db diagram](https://dbdiagram.io/d/61ae3c258c901501c0e31046)
