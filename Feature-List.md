@@ -15,7 +15,7 @@
 # Albums
   - Logged in users can post, edit, delete, and view their albums
 
-# *Albums
+# *Comments
   - Logged in users can post, delete, and view their comments on photos
   - Logged out users can view comments
 
