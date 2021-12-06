@@ -36,4 +36,4 @@
 
 ###
 
-![db diagram](https://dbdiagram.io/d/61ae3c258c901501c0e31046)
+![db diagram](https://github.com/JacobNicotra/authenitcat-me/blob/main/LairBnB_db_diagram.png)
