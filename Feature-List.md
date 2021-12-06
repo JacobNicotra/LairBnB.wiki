@@ -13,7 +13,7 @@
   - Logged out users can view photos posted by anyone
 
 # Albums
-  - Logged in users can post, edit, delete, and view their albums
+  - Logged in users can post, edit, delete, and view their albums (collections of photos that the user has uploaded)
 
 # *Comments
   - Logged in users can post, delete, and view their comments on photos
