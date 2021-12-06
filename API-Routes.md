@@ -1,4 +1,4 @@
-### Session/Auth
+### Auth
 * POST /signup
 * POST /login
 * POST /logout
