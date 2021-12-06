@@ -1,42 +1,35 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+## Users
+| Column Name | DataType |  details     |
+| ----------- | ----------- | ----------- | 
+| id | integer|  not null, primary key  |
+| username  | string |   not null, unique |
+| email|string | not null, unique |
+|hashed_password| string.bindary | not null |
 
 
-Table Users {
-  id integer
-  username varcharacter(255)
-  email varcharacter
-  password varcharacter
-}
+## Spots
+| Column Name | DataType |  details |
+| --------    | -------- | -------- |
+| id | integer|  not null, primary key  |
+| title | string | not null |
+| description | text | not null |
+| userId | integer | not null, foreign key |
 
-Table Spots {
-  id integer
-  title varcharacter
-  description text
-  datePosted datetime
-  userId integer
-}
+## Bookings
+| Column Name | DataType |  details |
+| --------    | -------- | -------- |
+| id | integer|  not null, primary key  |
+| reservation | datetime | not null, unique |
+| description | text |  |
+| userId | integer | not null, foreign key |
+| spotId | integer | not null, foreign key |
 
-Table Bookings {
-  id integer
-  reservationTime datetime
-  description text
-  userId integer
-  spotId integer
-}
-
-Table Reviews {
-  id integer
-  title varcharacter
-  rating integer
-  content text
-  userId integer
-  spotId integer
-}
+## Reviews
+| Column Name | DataType |  details |
+| --------    | -------- | -------- |
+| id | integer|  not null, primary key  |
+| title | string | not null |
+| rating | integer | not null |
+| content | text | |
+| userId | integer | not null, foreign key |
+| spotId | integer | not null, foreign key |
