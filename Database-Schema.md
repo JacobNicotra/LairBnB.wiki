@@ -16,7 +16,6 @@
 | userId | integer | not null, foreign key |
 
 ## Pictures
-## Spots
 | Column Name | DataType |  details |
 | --------    | -------- | -------- |
 | id | integer|  not null, primary key  |
