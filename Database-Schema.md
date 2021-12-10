@@ -25,7 +25,8 @@
 | Column Name | DataType |  details |
 | --------    | -------- | -------- |
 | id | integer|  not null, primary key  |
-| reservation | datetime | not null, unique |
+| check-in | dateonly | not null, unique |
+| check-out | dateonly | not null, unique |
 | description | text |  |
 | userId | integer | not null, foreign key |
 | spotId | integer | not null, foreign key |
