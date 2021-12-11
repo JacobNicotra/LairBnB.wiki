@@ -12,8 +12,10 @@
 
 ### Bookings
 * GET/api/spots/:spotId/bookings- display all bookings on a spot
-* GET/api/bookings/:bookingsId - display a specific booking (if owned by user)
+* GET/api/bookings/:bookingId - display a specific booking (if owned by user)
+* GET/api/users/:userId/bookings/ - display all bookings owned by user
 * POST/api/spots/:spotId/bookings - make a new booking
+* DELETE/api/bookings/:bookingId - delete a booking
 
 ### Reviews
 * GET/api/spots/:spotId/reviews - display all reviews on a spot
